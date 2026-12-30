@@ -1,5 +1,10 @@
 {
-  "pin": "0000",
+  "pin": "300406",
+  "music": {
+    "title": "Coming Up Roses",
+    "artist": "",
+    "song": "./assets/audio/song1.mp3"
+  },
   "hero": {
     "name": "Sabrina"
   },

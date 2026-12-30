@@ -79,7 +79,7 @@ const CONFIG = {
   // PIN you want visitors to enter — this is the one line most people
   // editing this file actually need to touch.
   pin: {
-    code: '0000',
+    code: '300406',
   },
 
   // The PIN → flower-fall → homepage reveal (js/intro.js). Every
