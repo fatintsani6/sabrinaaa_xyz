@@ -132,7 +132,7 @@
 
      On wider screens the menu itself lives directly in this center
      column as a plain visible bar — nothing to click to reveal it.
-     Below ~900px, seven spelled-out links stop comfortably fitting
+     Below ~900px, five spelled-out links stop comfortably fitting
      next to the logo, so `.nav-links` and `.bloom-toggle` share that
      same center column and swap places purely via CSS — the toggle
      (which still opens the full poetic chapter list in #gardenIndex)
@@ -146,8 +146,6 @@
     <li><a href="#reasons" data-nav>Reasons</a></li>
     <li><a href="#message" data-nav>Letter</a></li>
     <li><a href="#playlist" data-nav>Song</a></li>
-    <li><a href="#countdown" data-nav>Countdown</a></li>
-    <li><a href="#finale" data-nav>Bloom</a></li>
   </ul>
 
   <button type="button" class="bloom-toggle" id="bloomToggle" aria-label="Open menu" aria-expanded="false" aria-controls="gardenIndex">
@@ -169,7 +167,7 @@
   <div class="nav-chapter" id="navChapter" aria-hidden="true">
     <span class="nav-chapter-num" id="navChapterNum">01</span>
     <span class="nav-chapter-sep">/</span>
-    <span class="nav-chapter-total" id="navChapterTotal">07</span>
+    <span class="nav-chapter-total" id="navChapterTotal">05</span>
   </div>
 </div>
 
@@ -181,8 +179,6 @@
       <li><a href="#reasons" data-nav><span class="num">03</span>Every Reason Why</a></li>
       <li><a href="#message" data-nav><span class="num">04</span>What I Never Said</a></li>
       <li><a href="#playlist" data-nav><span class="num">05</span>Our Song</a></li>
-      <li><a href="#countdown" data-nav><span class="num">06</span>Until Then</a></li>
-      <li><a href="#finale" data-nav><span class="num">07</span>Full Bloom</a></li>
     </ul>
     <p class="garden-index-foot">A garden, grown one page at a time — for you</p>
   </div>
@@ -276,7 +272,6 @@
       </p>
       <div class="letter-sign">
         <span class="who">With all my love</span>
-        <span class="from">Prince G</span>
       </div>
     </div>
   </div>
@@ -312,50 +307,14 @@
   </div>
 </section>
 
-<!-- COUNTDOWN -->
-<section id="countdown">
-  <div class="section-head">
-    <p class="eyebrow">Next bloom</p>
-    <h2>Counting the days <em>till it blooms again</em>, nggak sabar rasanya</h2>
-  </div>
-
-  <div class="dial-row" id="dialRow">
-    <div class="dial" data-unit="days"><svg viewBox="0 0 150 150"><circle class="track" cx="75" cy="75" r="68"/><circle class="prog" cx="75" cy="75" r="68"/></svg><span class="val">00</span><span class="lbl">Hari</span></div>
-    <div class="dial" data-unit="hours"><svg viewBox="0 0 150 150"><circle class="track" cx="75" cy="75" r="68"/><circle class="prog" cx="75" cy="75" r="68"/></svg><span class="val">00</span><span class="lbl">Jam</span></div>
-    <div class="dial" data-unit="minutes"><svg viewBox="0 0 150 150"><circle class="track" cx="75" cy="75" r="68"/><circle class="prog" cx="75" cy="75" r="68"/></svg><span class="val">00</span><span class="lbl">Menit</span></div>
-    <div class="dial" data-unit="seconds"><svg viewBox="0 0 150 150"><circle class="track" cx="75" cy="75" r="68"/><circle class="prog" cx="75" cy="75" r="68"/></svg><span class="val">00</span><span class="lbl">Detik</span></div>
-  </div>
-</section>
-
-<!-- FINALE -->
-<section class="finale" id="finale">
-  <svg class="finale-bloom" viewBox="0 0 100 100" id="finaleBloomSVG">
-    <g transform="translate(50,50)">
-      <ellipse class="fpetal" cx="0" cy="-24" rx="10" ry="24" fill="var(--rose)"/>
-      <ellipse class="fpetal" cx="0" cy="-24" rx="10" ry="24" fill="var(--rose)" transform="rotate(72)"/>
-      <ellipse class="fpetal" cx="0" cy="-24" rx="10" ry="24" fill="var(--rose)" transform="rotate(144)"/>
-      <ellipse class="fpetal" cx="0" cy="-24" rx="10" ry="24" fill="var(--rose)" transform="rotate(216)"/>
-      <ellipse class="fpetal" cx="0" cy="-24" rx="10" ry="24" fill="var(--rose)" transform="rotate(288)"/>
-      <circle r="10" fill="var(--gold)"/>
-    </g>
-  </svg>
-  <p class="eyebrow" style="justify-content:center;">The last page, the first of many</p>
-  <h2>Happy <em>Birthday</em>, sayang</h2>
-  <p class="quote">"You are my today, and all of my tomorrows."</p>
-  <p class="wish">Here's to you — selamanya, and to every year this garden gets a little wilder. 🌹</p>
-  <button type="button" class="finale-btn" id="confettiBtn">Let the petals fall</button>
-</section>
-
 <footer>
   <div class="mark2">For You</div>
-  <p>Grown, page by page, with all my love, selalu — Prince G</p>
+  <p>Grown, page by page, with all my love, selalu</p>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
-
 <script src="./js/config.js"></script>
 <script src="./js/data-loader.js"></script>
 <script src="./js/utils.js"></script>
@@ -366,7 +325,6 @@
 <script src="./js/hero.js"></script>
 <script src="./js/scroll-reveal.js"></script>
 <script src="./js/music-player.js"></script>
-<script src="./js/countdown.js"></script>
 <script src="./js/pin-intro.js"></script>
 </body>
 </html>

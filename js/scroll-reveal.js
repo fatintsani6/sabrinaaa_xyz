@@ -61,14 +61,9 @@ function initScrollFX(){
     onEnter: () => engine.setMood(0.45), onEnterBack: () => engine.setMood(0.45),
     onLeave: () => engine.setMood(1), onLeaveBack: () => engine.setMood(1)
   });
-  ScrollTrigger.create({
-    trigger: '#finale', start:'top 65%',
-    onEnter: () => engine.setMood(1.7), onLeaveBack: () => engine.setMood(1)
-  });
-
   // keep the full index, the always-visible nav bar, and the nav's
   // live chapter indicator all in sync with scroll position
-  const sectionOrder = ['#hero','#gallery','#reasons','#message','#playlist','#countdown','#finale'];
+  const sectionOrder = ['#hero','#gallery','#reasons','#message','#playlist'];
   const navChapterNum   = document.getElementById('navChapterNum');
   const navChapterTotal = document.getElementById('navChapterTotal');
   const navLinks = document.querySelectorAll('#navLinks a');

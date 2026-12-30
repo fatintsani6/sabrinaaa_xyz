@@ -626,17 +626,12 @@
       onEnter: () => engine.setMood(0.45), onEnterBack: () => engine.setMood(0.45),
       onLeave: () => engine.setMood(1), onLeaveBack: () => engine.setMood(1)
     });
-    ScrollTrigger.create({
-      trigger: '#finale', start:'top 65%',
-      onEnter: () => engine.setMood(1.7), onLeaveBack: () => engine.setMood(1)
-    });
-
     // keep the full index in sync with scroll position, so opening
     // it always shows where you currently are
     function setActiveSection(id){
       gardenIndexLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
     }
-    ['#hero','#gallery','#reasons','#message','#playlist','#countdown','#finale'].forEach(id=>{
+    ['#hero','#gallery','#reasons','#message','#playlist'].forEach(id=>{
       ScrollTrigger.create({
         trigger:id, start:'top 55%', end:'bottom 55%',
         onToggle: self => { if (self.isActive) setActiveSection(id); }
